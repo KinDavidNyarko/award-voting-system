@@ -1,0 +1,28 @@
+{
+  "name": "award-voting-system",
+  "version": "1.0.0",
+  "description": "USSD Award Voting System with Mobile Money and SMS Integration",
+  "main": "backend/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js",
+    "test": "echo \"No tests yet\""
+  },
+  "keywords": [
+    "USSD",
+    "Award Voting",
+    "Node.js",
+    "Express",
+    "PostgreSQL",
+    "Mobile Money"
+  ],
+  "author": "Spices & Roses",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14",
+    "pg": "^8.22.0"
+  }
+}
